@@ -32,6 +32,15 @@ DEFAULT_COMMANDS = [
         },
     },
     {
+        "name": "Handshake",
+        "payload": {
+            "type": "handshake",
+            "deviceId": "device-001",
+            "firmwareVersion": "1.0.0",
+            "capabilities": ["telemetry", "alerts"],
+        },
+    },
+    {
         "name": "HTTP POST sample",
         "payload": {
             "method": "POST",
